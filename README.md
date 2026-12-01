@@ -88,6 +88,11 @@ Here is the official project showcase infographic for **Kursi (كرسي)**, summ
 
 ---
 
+## Closing Credits & Outro (`Credits/Outro.mp4`)(Credits/outro Preview Frame.jpg)
+A 27-second closing credits video outro for the **Kursi (كرسي)** capstone project under the **Digital Arts Track** of the **Digital Egypt Pioneers Initiative (DEPI)**, designed with dark forest green and glowing emerald/gold visual elements matching the project's identity.
+
+---
+
 ## 📂 Project Files
 ```text
 ├── assets/                  # Illustrator (.ai) vector files and exported layers
