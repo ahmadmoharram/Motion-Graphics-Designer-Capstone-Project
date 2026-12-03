@@ -36,8 +36,8 @@ Here is the official project showcase infographic for **Kursi (كرسي)**, summ
 | Scene | Time | Voiceover Script | Visual / After Effects Action |
 | :--- | :--- | :--- | :--- |
 | **Scene 1** | 00:00 - 00:26 | مشوار بسيط.. ممكن يبقى صعب.. وخصوصاً لما الطريق يطول والتعب يزيد، و تحتاج بس مكان ترتاح فيه شويه | Wide shot of a crowded street, an elderly person walking slowly looking exhausted, with a thought bubble indicating fatigue. |
-| **Scene 2** | 00:27 - 00:36 | بس إيه رأيك لو أقرب مكان ترتاح فيه بقى على بعد خطوة منك؟ مع تطبيق كرسي راحتك أقرب مما تتخيل | Young man appears with a smart phone showing the icon of "Kursi" app. |
-| **Scene 3** | 00:37 - 00:52 |كرسي تطبيق بيساعدك توصل لأقرب كرسي متاح حواليك، تقدر تقعد عليه و ترتاح مجانا و من غير أي مقابل، و ده من خلال مبادرة مجتمعية بيشارك فيها أصحاب المحلات عشان يوفروا كراسي للمارة و يساعدوهم يلاقوا مكان يرتاحوا فيه وسط مشاويرهم | GPS map interface on the mobile showing walking directions to nearest available chair. |
+| **Scene 2** | 00:27 - 00:36 | بس إيه رأيك لو أقرب مكان ترتاح فيه بقى على بعد خطوة منك؟ مع تطبيق كرسي، راحتك أقرب مما تتخيل | Young man appears with a smart phone showing the icon of "Kursi" app. |
+| **Scene 3** | 00:37 - 00:52 |كرسي؛ تطبيق بيساعدك توصل لأقرب كرسي متاح حواليك، تقدر تقعد عليه و ترتاح مجانا و من غير أي مقابل، و ده من خلال مبادرة مجتمعية بيشارك فيها أصحاب المحلات عشان يوفروا كراسي للمارة و يساعدوهم يلاقوا مكان يرتاحوا فيه وسط مشاويرهم | GPS map interface on the mobile showing walking directions to nearest available chair. |
 | **Scene 4** | 00:53 - 01:17 |لأن الراحة حق لكل واحد فينا و مشوارك يستاهل يبقى أسهل. كرسي .. راحتك في طريقك | The person sits comfortably on the free chair, followed by the closing credits. |
 
 ---
