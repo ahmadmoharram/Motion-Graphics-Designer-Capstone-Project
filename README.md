@@ -17,12 +17,12 @@ Here is the official project showcase infographic for **Kursi (كرسي)**, summ
 ## 📌 Project Idea: "Kursi" (كرسي)
 **"Kursi"** is a community-driven mobile application concept designed to solve a common urban challenge: pedestrian fatigue. The app connects walkers looking for a place to rest with local businesses, shops, and partner venues that offer free outdoor seating ("Kursi"). 
 
-* **Objective:** Create a polished 30-second promotional motion graphics video highlighting social responsibility and urban comfort.
+* **Objective:** Create a polished promotional motion graphics video highlighting social responsibility and urban comfort.
 * **Key Storyboard Flow:** 
-  1. A tired pedestrian struggling in a bustling Cairo street (Zamalek).
-  2. A push notification triggers the **Kursi** app on their smartphone.
-  3. GPS routing guides the user to the nearest free resting spot at a local venue ("مقهى السعادة").
-  4. The user sits down comfortably, showcasing the wider initiative across different city locations.
+  1. A tired pedestrian struggling in a bustling Cairo street.
+  2. A young man shows him the **Kursi** app on his smartphone.
+  3. GPS routing guides the user to the nearest free resting spot at a local venue.
+  4. The user sits down comfortably.
 
 ---
 
@@ -52,14 +52,14 @@ Here is the official project showcase infographic for **Kursi (كرسي)**, summ
 
 ## 📅 Work Plan
 * **Phase 1: Concept & Storyboarding (Days 1–2)**
-  * Brainstorming the "Kursi" app concept and drafting the 6-panel storyboard.
+  * Brainstorming the "Kursi" app concept and drafting the 4-panel storyboard.
   * Allocating team responsibilities and setting timeline milestones.
 * **Phase 2: Asset Design & Illustration (Days 3–4)**
   * Designing vector assets, character rigs, and UI mockups using **Adobe Illustrator**.
   * Organizing clean layer structures for smooth animation.
 * **Phase 3: Animation & Motion Graphics (Days 5–7)**
   * Importing vector compositions into **Adobe After Effects**.
-  * Animating character movements, map routing paths, and UI notification transitions.
+  * Animating character movements and map routing paths.
 * **Phase 4: Audio Engineering & Final Editing (Days 8–9)**
   * Recording, cleaning, and mastering the voiceover and background track in **Adobe Audition**.
   * Assembling the final sequence, applying timeline cuts, and mixing audio in **Adobe Premiere Pro**.
@@ -76,7 +76,7 @@ Here is the official project showcase infographic for **Kursi (كرسي)**, summ
 ---
 
 ## 📈 KPIs (Key Performance Indicators)
-* **Adherence to Duration:** Successfully delivering the promotional video strictly within the 30-second timeframe limit.
+* **Adherence to Duration:** Successfully delivering the promotional video within the timeframe limit.
 * **Toolchain Integration:** Successful utilization of all mandated Adobe software packages (Illustrator, After Effects, Premiere Pro, Audition).
 * **Visual & Narrative Clarity:** Clear demonstration of the problem-solution workflow through the storyboard and smooth motion transitions.
 * **Collaboration & Documentation:** Effective version control and clean repository structure via GitHub.
