@@ -14,6 +14,12 @@ Here is the official project showcase infographic for **Kursi (كرسي)**, summ
 
 ---
 
+## 📽️ Presentation
+
+* **Canva Presentation:** [View the Kursi (كرسي) Capstone Presentation on Canva](https://canva.link/e388fqzq6uqjpev) — Covers the project introduction, team, problem & solution, storyboard, scenes, tools & technologies, and impact.
+
+---
+
 ## 📌 Project Idea: "Kursi" (كرسي)
 **"Kursi"** is a community-driven mobile application concept designed to solve a common urban challenge: pedestrian fatigue. The app connects walkers looking for a place to rest with local businesses, shops, and partner venues that offer free outdoor seating ("Kursi"). 
 
