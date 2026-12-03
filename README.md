@@ -74,10 +74,11 @@ Here is the official project showcase infographic for **Kursi (كرسي)**, summ
 ---
 
 ## ⚙️ Roles & Responsibilities
-* **Ahmed Moharram Tawfik:** Creative Direction, Concept Design, and Storyboard Development (Overseeing the overall vision, scriptwriting, and vector asset planning).
-* **Sabah Ramadan Ahmed:** Asset Design & Illustration (Creating vector graphics, character rigs, and UI elements in Adobe Illustrator).
-* **Nada Nasr Mohamed:** Motion Graphics & Animation (Handling After Effects compositions, character movements, and map/GPS UI animations).
-* **Lamiaa Medhat Elhosseny:** Audio Engineering & Post-Production (Managing voiceover recording, audio mixing in Adobe Audition, timeline assembly, and final export in Adobe Premiere Pro).
+* **Ahmed Moharram:** Creative Director & Team Leader
+* **Sabah Ramadan:** Animation & Editing
+* **Nada Nasr:** Storyboard & End Credits
+* **Lamiaa Elhosseny:** Script & Presentation
+* **Supervised By:** Eng. Galal Badr
 
 ---
 
