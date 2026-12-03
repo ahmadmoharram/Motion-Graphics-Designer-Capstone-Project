@@ -35,10 +35,10 @@ Here is the official project showcase infographic for **Kursi (كرسي)**, summ
 
 | Scene | Time | Voiceover Script | Visual / After Effects Action |
 | :--- | :--- | :--- | :--- |
-| **Scene 1** | 00:00 - 00:07 | "يوم طويل.. مشي كتير.. وفي نص المشوار بتحس بالتعب وعاوز بس دقيقة ترتاح فيها.." | Wide shot of a crowded street, an elderly person walking slowly looking exhausted, with a thought bubble indicating fatigue[cite: 6]. |
-| **Scene 2** | 00:07 - 00:14 | "بس تلاقي فين مكان مجاني تقعد تحس فيه براحتك؟ الحل في تطبيق 'كرسي'!" | Smartphone appears with a slight vibration and a push notification showing the nearest resting place[cite: 6]. |
-| **Scene 3** | 00:14 - 00:21 | "بضغطة زرار، بيدلك على أقرب كرسي مجاني في طريقك، مقدم من أصحاب المتاجر والمصالح لدعم المارة." | GPS map interface on the mobile showing walking directions to "مقهى السعادة" (150 meters away)[cite: 6]. |
-| **Scene 4** | 00:21 - 00:30 | "امشي براحتك.. ومتشيلش هم التعب. مع كرسي.. رحلتك أسهل." | The person sits comfortably on the free chair drinking water, followed by a general view of several streets (Tahrir, Ramses Station) with the final app logo[cite: 6]. |
+| **Scene 1** | 00:00 - 00:26 | مشوار بسيط.. ممكن يبقى صعب.. وخصوصاً لما الطريق يطول والتعب يزيد، و تحتاج بس مكان ترتاح فيه شويه | Wide shot of a crowded street, an elderly person walking slowly looking exhausted, with a thought bubble indicating fatigue. |
+| **Scene 2** | 00:27 - 00:36 | بس إيه رأيك لو أقرب مكان ترتاح فيه بقى على بعد خطوة منك؟ مع تطبيق كرسي راحتك أقرب مما تتخيل | Young man appears with a smart phone showing the icon of "Kursi" app. |
+| **Scene 3** | 00:37 - 00:52 |كرسي تطبيق بيساعدك توصل لأقرب كرسي متاح حواليك، تقدر تقعد عليه و ترتاح مجانا و من غير أي مقابل، و ده من خلال مبادرة مجتمعية بيشارك فيها أصحاب المحلات عشان يوفروا كراسي للمارة و يساعدوهم يلاقوا مكان يرتاحوا فيه وسط مشاويرهم | GPS map interface on the mobile showing walking directions to nearest available chair. |
+| **Scene 4** | 00:53 - 01:00 |لأن الراحة حق لكل واحد فينا و مشوارك يستاهل يبقى أسهل. كرسي .. راحتك في طريقك | The person sits comfortably on the free chair, followed by the closing credits. |
 
 ---
 
