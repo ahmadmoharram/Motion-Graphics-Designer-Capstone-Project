@@ -119,6 +119,7 @@ Here is the official project showcase infographic for **Kursi (كرسي)**, summ
 
 ![END](Video/Samanoudy.jpg)
 * **Watch on YouTube:** END - (https://youtu.be/0A3ZRLeDY5o)
+* **Watch on Google Drive:** END - (https://drive.google.com/file/d/1Xxy9rXnCbduGkyofnoR9zkvPaq6S4hnd/view?usp=sharing)
 
 ---
 
