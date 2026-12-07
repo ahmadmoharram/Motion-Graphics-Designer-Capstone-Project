@@ -19,7 +19,7 @@ Here is the official project showcase infographic for **Kursi (كرسي)**, summ
 * **Canva Presentation:** [View the Kursi (كرسي) Capstone Presentation on Canva](https://canva.link/e388fqzq6uqjpev) — Covers the project introduction, team, problem & solution, storyboard, scenes, tools & technologies, and impact.
 
 <p align="center">
-  <img src="Kursi Presentation.png" alt="Kursi Presentation" width="100%">
+  <img src="Presentation/Kursi Presentation.png" alt="Kursi Presentation" width="100%">
 </p>
 
 ---
