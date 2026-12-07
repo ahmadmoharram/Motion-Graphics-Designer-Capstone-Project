@@ -104,6 +104,7 @@ Here is the official project showcase infographic for **Kursi (كرسي)**, summ
 [![Watch Kursi Promotional Video](https://img.youtube.com/vi/H77mtfuCfrw/maxresdefault.jpg)](http://www.youtube.com/watch?v=H77mtfuCfrw)
 
 * **Watch on YouTube:** [Kursi (كرسي) — Final Motion Graphics Video](http://www.youtube.com/watch?v=H77mtfuCfrw)
+* **Watch on Google Drive:** [Kursi (كرسي) — Final Motion Graphics Video](https://drive.google.com/file/d/1MRVYJQlv1nmeGMA10XaMh6_aQoN6RMzR/view?usp=sharing)
 
 ---
 
@@ -112,7 +113,7 @@ Here is the official project showcase infographic for **Kursi (كرسي)**, summ
 [![Watch Kursi Outro Video](https://img.youtube.com/vi/ky8HwBaMOLw/maxresdefault.jpg)](http://www.youtube.com/watch?v=ky8HwBaMOLw)
 
 * **Watch on YouTube:** [Kursi (كرسي) — Closing Credits & Outro](http://www.youtube.com/watch?v=ky8HwBaMOLw)
-* **Watch on Google Drive:** [Kursi (كرسي) — Closing Credits & Outro]([http://www.youtube.com/watch?v=ky8HwBaMOLw](https://drive.google.com/file/d/1L_Hy7tais8yTQsKlRdPN4qXixLg7MCcK/view?usp=sharing)
+* **Watch on Google Drive:** [Kursi (كرسي) — Closing Credits & Outro](https://drive.google.com/file/d/1L_Hy7tais8yTQsKlRdPN4qXixLg7MCcK/view?usp=sharing)
 
 ---
 
