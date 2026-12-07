@@ -112,6 +112,7 @@ Here is the official project showcase infographic for **Kursi (كرسي)**, summ
 [![Watch Kursi Outro Video](https://img.youtube.com/vi/ky8HwBaMOLw/maxresdefault.jpg)](http://www.youtube.com/watch?v=ky8HwBaMOLw)
 
 * **Watch on YouTube:** [Kursi (كرسي) — Closing Credits & Outro](http://www.youtube.com/watch?v=ky8HwBaMOLw)
+* **Watch on Google Drive:** [Kursi (كرسي) — Closing Credits & Outro]([http://www.youtube.com/watch?v=ky8HwBaMOLw](https://drive.google.com/file/d/1L_Hy7tais8yTQsKlRdPN4qXixLg7MCcK/view?usp=sharing)
 
 ---
 
