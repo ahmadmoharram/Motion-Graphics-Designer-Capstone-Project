@@ -115,6 +115,14 @@ Here is the official project showcase infographic for **Kursi (كرسي)**, summ
 
 ---
 
+## 🌟 سمنودي ماسك كرسي (`00:11`)
+
+[![Watch END](Video/mq3.webp)](https://youtu.be/0A3ZRLeDY5o)
+
+* **Watch on YouTube:** END(https://youtu.be/0A3ZRLeDY5o)
+
+---
+
 ## 📂 Project Files
 ```text
 ├── assets/                  # Illustrator (.ai) vector files and exported layers
